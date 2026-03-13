@@ -1,0 +1,27 @@
+# Core dependencies
+opencv-python
+mediapipe
+pyautogui
+pynput
+numpy
+
+# GUI (for bhumitgui.py)
+Pillow
+
+# Web controller (for autoscrpit.py)
+flask
+
+# Voice typing - Whisper (for test.py, voice_typing.py)
+openai-whisper
+SpeechRecognition
+pyaudio
+
+# Voice typing - Vosk (for vosk_voice_typing.py)
+vosk
+sounddevice
+
+# Voice typing - DeepSpeech (for voice.py)
+deepspeech==0.9.3
+
+# Keyboard / hotkey detection
+keyboard
